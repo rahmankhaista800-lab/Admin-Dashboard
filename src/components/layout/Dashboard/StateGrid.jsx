@@ -1,3 +1,4 @@
+
 import React from "react";
 
 const stats = [
@@ -104,27 +105,3 @@ const StateGrid = () => {
 };
 
 export default StateGrid;
-
-// import React from "react";
-
-// const stats = [
-//   { title: "Revenue", value: "$45K" },
-//   { title: "Users", value: "2.3K" },
-//   { title: "Orders", value: "1.2K" },
-//   { title: "Growth", value: "+12%" },
-// ];
-
-// const StateGrid = () => {
-//   return (
-//     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-//       {stats.map((s, i) => (
-//         <div key={i} className="bg-white dark:bg-slate-900 p-4 rounded-xl border">
-//           <p>{s.title}</p>
-//           <h2 className="text-xl font-bold">{s.value}</h2>
-//         </div>
-//       ))}
-//     </div>
-//   );
-// };
-
-// export default StateGrid;

@@ -90,24 +90,4 @@ const Header = ({sideBarCollapsed,onToggleSidebar}) => {
 
 export default Header;
 
-// import React from "react";
 
-// const Header = ({ onToggleSidebar, darkMode, setDarkMode }) => {
-//   return (
-//     <div className="flex justify-between items-center p-4 bg-white dark:bg-slate-900 border-b">
-
-//       <button onClick={onToggleSidebar}>
-//         <i className="fa-solid fa-bars text-xl"></i>
-//       </button>
-
-//       <h1 className="text-xl font-bold">Dashboard</h1>
-
-//       <button onClick={() => setDarkMode(!darkMode)}>
-//         <i className={`fa-solid ${darkMode ? "fa-moon" : "fa-sun"}`}></i>
-//       </button>
-
-//     </div>
-//   );
-// };
-
-// export default Header;
